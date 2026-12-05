@@ -18,6 +18,6 @@ spec:
     - type: cron
       metadata:
         timezone: Europe/Brussels
-        start: "20 10 * * *"
-        end: "30 10 * * *"
+        start: "0 8 * * 1-5"
+        end: "0 18 * * 1-5"
         desiredReplicas: "2"
